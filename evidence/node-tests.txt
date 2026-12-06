@@ -1,0 +1,15 @@
+✔ reproduces false success before repair: save failed, text lost, zero rows (7.016375ms)
+✔ failed save is visible and preserves the request (1.22525ms)
+✔ retry after failed save confirms one row before clearing the form (5.048291ms)
+✔ rapid double submission and a completed form cannot create a duplicate (16.499375ms)
+✔ network exception keeps content and permits another attempt (0.530375ms)
+✔ blank input never reaches the save function (0.183917ms)
+✔ an OK-shaped response without confirmation ID is not a success (0.103292ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 308.479834

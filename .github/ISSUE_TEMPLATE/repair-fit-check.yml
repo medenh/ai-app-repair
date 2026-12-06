@@ -1,0 +1,42 @@
+name: Repair scope check
+description: A non-confidential scope request. This is public and is not a paid order.
+title: "[Scope check] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One accepted issue is USD149. We agree fit, acceptance criteria and delivery timing before payment. Do not post private code, credentials or customer data here. A private transfer channel and AI/data-processing requirements must be agreed before source is shared.
+  - type: dropdown
+    id: builder
+    attributes:
+      label: Project builder / stack
+      options:
+        - Lovable export
+        - Bolt export
+        - Other React / Vite project
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: One symptom and the safe-to-share error
+      description: Keep this summary non-confidential.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction, expected result and actual result
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment and dependency versions
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public request
+      options:
+        - label: I understand this issue is public and I have not included private source, credentials or customer data.
+          required: true
